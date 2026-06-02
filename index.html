@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    pagina web para probar el POST
+    <script>
+        consolet.log ("funciona")
+        fetch("/reporte", {
+            method: "POST",
+            headers: {"content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            mensaje: "Cierre de la tarea de la semana 5"
+        })
+        } )
+        .then(respuesta => respuesta.json())
+  .then(datos => {
+    consolet.log("exito:", datos);
+  })
+  .catch(error => {
+    console.error("Error:", error);
+  });
+    </script>
+</body>
+</html>

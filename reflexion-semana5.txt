@@ -1,0 +1,10 @@
+Las APIs pueden ayudar mucho a las comunidades porque permiten que diferentes plataformas y herramientas se conecten entre sí de manera organizada.
+Gracias a ellas, la información sobre reportes, emergencias o alertas puede compartirse en tiempo real y llegar más rápido a las personas correctas.
+Por ejemplo, una comunidad podría reportar daños en vías, fallas de servicios o situaciones de riesgo desde una aplicación móvil.
+Esa información automáticamente podría enviarse a entidades, líderes comunitarios o grupos de apoyo.
+También ayudan a evitar la desorganización, ya que todos los datos quedan centralizados y fáciles de consultar.
+Además, facilitan la transparencia, porque cualquier persona autorizada puede hacer seguimiento a los reportes realizados.
+Las APIs también permiten integrar mapas, notificaciones y sistemas de comunicación en una sola herramienta.
+Esto fortalece la participación ciudadana y hace que las comunidades sean más activas y conectadas.
+En situaciones de emergencia, compartir información rápida y precisa puede marcar una gran diferencia.
+Al final, las APIs no solo conectan sistemas, también ayudan a conectar personas y soluciones para el bienestar colectivo.

@@ -1,0 +1,3 @@
+En la ruta / sale "Servidor activo"
+En la ruta /saludo sale "Hola comunidad"
+En la ruta /mensaje/juan sale "saludo juan"
